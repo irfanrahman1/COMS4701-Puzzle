@@ -1,0 +1,7 @@
+path to goal: ['Up', 'Left', 'Left']
+cost of path: 3
+nodes expanded: 3
+search depth: 3
+max search depth: 3
+running time: 0.00003815
+max ram usage: 10.48437500
